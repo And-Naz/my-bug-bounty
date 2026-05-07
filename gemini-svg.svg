@@ -1,0 +1,7 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <circle id="myCircle" cx="100" cy="100" r="80" fill="royalblue" cursor="pointer" />
+  
+  <script>
+    alert("Ando maladec")
+  </script>
+</svg>
